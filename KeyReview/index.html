@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keyslap · Key library</title>
+<link rel="icon" href="assets/pop-chat/letter-k.svg"><link rel="stylesheet" href="site/library.css">
+<script src="site/catalog.js" defer></script><script src="site/library.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="./index.html" class="brand"><img src="site/logo.svg" alt="Keyslap"></a>
+<nav aria-label="Review views">
+<button data-view="library"><i data-i="grid"></i>Library</button>
+<button data-view="compare"><i data-i="compare"></i>Compare</button>
+<button data-view="flagged"><i data-i="flag"></i>Flagged <b id="counter">0</b></button>
+</nav>
+<button id="export" class="ink"><i data-i="download"></i>Export review</button>
+</div></header>
+<main class="wrap">
+<section id="hero" data-theme="0">
+<div class="copy"><div class="eyebrow" id="edition"></div><h1 id="title"></h1><p id="about"></p></div>
+<div class="composition">
+<svg class="scribbles" viewBox="0 0 550 200" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.5" aria-hidden="true">
+<path d="M67 15Q70 39 91 39Q70 46 68 64Q62 43 44 42Q65 37 67 15Z" fill="#fff32c"/>
+<path d="M459 128Q461 152 485 155Q466 158 460 181Q454 160 436 156Q455 150 459 128Z" fill="#fff"/>
+<path d="M500 28l-16 17m32 4-24 9m-13-41-6 19M48 132l12 2m-13 13 15-3M25 111q-42 51 14 64q61 12 56-9q-7-13-17 2t30 24"/>
+</svg>
+<div id="chord"></div></div>
+<button id="shuffle" title="Preview another shortcut" aria-label="Preview another shortcut"><i data-i="shuffle"></i></button>
+</section>
+<div id="packs" aria-label="Style packs"></div>
+<section id="tools" aria-label="Find keys">
+<label class="search"><i data-i="search"></i><input id="query" type="search" placeholder="Search keys…" autocomplete="off" aria-label="Search keys"><kbd>/</kbd></label>
+<label class="filter"><i data-i="filter"></i><select id="group" aria-label="Key category"><option value="">All categories</option></select><i data-i="down"></i></label>
+<span id="count" aria-live="polite"></span>
+<div class="swatches" id="surfaces" aria-label="Preview background"></div>
+</section>
+<section id="library" aria-label="Key designs"></section>
+</main>
+<dialog aria-labelledby="keyname" id="detail">
+<div class="top"><button id="prev" aria-label="Previous key" title="Previous key (←)"><i data-i="left"></i></button><button id="next" aria-label="Next key" title="Next key (→)"><i data-i="right"></i></button><span id="position"></span><button id="close" aria-label="Close"><i data-i="close"></i></button></div>
+<div class="columns">
+<div id="stage"><button id="art" title="Enlarge artwork" aria-label="Enlarge artwork" aria-pressed="false"></button><div id="backdrops" class="swatches"></div></div>
+<div id="details"><div id="category"></div><h2 id="keyname"></h2>
+<div id="variants"></div><strong id="packname"></strong>
+<div class="downloads"><a id="svg" download><i data-i="download"></i>SVG</a><a id="native" download><i data-i="download"></i>VectorCraft</a></div>
+<label for="note">Edit request</label>
+<textarea id="note" placeholder="What should change on this key?" maxlength="2400"></textarea>
+<div class="bottom"><button id="flag" class="ink"></button><span id="save"></span></div>
+</div>
+</div></dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>
